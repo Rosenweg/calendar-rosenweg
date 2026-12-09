@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="rw_nextcloud">Rosenweg-Nextcloud</string>
     <string name="rw_kalender_verwalten">Nextcloud-Kalender verwalten</string>
     <string name="rw_kalender_verwalten_text">Kalender anlegen, umbenennen, löschen. Ein- und ausblenden: Filter im Kalender, Farbe: Kalender verwalten.</string>
     <string name="rw_protokoll">Abgleich-Protokoll</string>

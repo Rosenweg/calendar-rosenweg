@@ -22,6 +22,7 @@ import org.fossify.calendar.extensions.cancelScheduledAutomaticBackup
 import org.fossify.calendar.extensions.config
 import org.fossify.calendar.extensions.eventsHelper
 import org.fossify.calendar.extensions.getSyncedCalDAVCalendars
+import org.fossify.calendar.extensions.launchAbout
 import org.fossify.calendar.extensions.scheduleNextAutomaticBackup
 import org.fossify.calendar.extensions.showImportEventsDialog
 import org.fossify.calendar.extensions.tryImportEventsFromFile
@@ -119,6 +120,7 @@ import org.fossify.commons.helpers.PERMISSION_READ_STORAGE
 import org.fossify.commons.helpers.PERMISSION_WRITE_CALENDAR
 import org.fossify.commons.helpers.PERMISSION_WRITE_STORAGE
 import org.fossify.commons.helpers.PRIMARY_COLOR
+import org.fossify.commons.helpers.RosenwegEinstellungen
 import org.fossify.commons.helpers.SNOOZE_TIME
 import org.fossify.commons.helpers.SUNDAY_FIRST
 import org.fossify.commons.helpers.TEXT_COLOR
@@ -169,6 +171,8 @@ class SettingsActivity : SimpleActivity() {
             scrollingView = binding.settingsNestedScrollview,
             topAppBar = binding.settingsAppbar
         )
+        // Rosenweg: gemeinsamer Abschnitt (Konto und Nextcloud, Updates, Ueber) ganz oben
+        RosenwegEinstellungen.einbinden(this, binding.settingsHolder) { launchAbout() }
     }
 
     override fun onResume() {
@@ -179,9 +183,6 @@ class SettingsActivity : SimpleActivity() {
 
     private fun setupSettingItems() {
         setupCustomizeColors()
-        binding.settingsRwUpdatesHolder.setOnClickListener {
-            ch.rosenweg4303.updater.RosenwegUpdater.jetztPruefen(this)
-        }
         setupCustomizeNotifications()
         setupUseEnglish()
         setupLanguage()
@@ -365,24 +366,11 @@ class SettingsActivity : SimpleActivity() {
     }
 
     /**
-     * Rosenweg: Kalender der Rosenweg-Nextcloud (CalDAV direkt, commons-rosenweg). Der Eintrag zeigt
-     * den tatsaechlichen Stand (CloudStatus) und oeffnet die gemeinsame Seite "Rosenweg-Nextcloud"
-     * (nicht angemeldet: dort gleich der Anmeldeschirm). Dazu: Kalender verwalten, Abgleich-Protokoll.
+     * Rosenweg: Kalender der Rosenweg-Nextcloud (CalDAV direkt, commons-rosenweg). Anmelden und Stand
+     * zeigt der gemeinsame Rosenweg-Abschnitt oben ("Konto und Nextcloud"); hier bleiben Kalender
+     * verwalten und das Abgleich-Protokoll. Die Kalender-Berechtigung fragt RosenwegNextcloud.abgleichen.
      */
     private fun setupNextcloud(): Unit = with(binding) {
-        settingsNextcloud.text = ch.rosenweg4303.cloud.CloudStatus.kurz(this@SettingsActivity)
-        settingsNextcloudHolder.setOnClickListener {
-            handlePermission(PERMISSION_WRITE_CALENDAR) { schreiben ->
-                if (!schreiben) return@handlePermission
-                handlePermission(PERMISSION_READ_CALENDAR) { lesen ->
-                    if (!lesen) return@handlePermission
-                    startActivity(
-                        android.content.Intent(this@SettingsActivity, ch.rosenweg4303.cloud.AnmeldenActivity::class.java)
-                            .putExtra(ch.rosenweg4303.cloud.AnmeldenActivity.EXTRA_BESCHREIBUNG, org.fossify.calendar.helpers.RosenwegNextcloud.BESCHREIBUNG)
-                    )
-                }
-            }
-        }
         val verbunden = ch.rosenweg4303.cloud.KontoSpeicher(this@SettingsActivity).laden() != null
         settingsNextcloudKalenderHolder.beVisibleIf(verbunden)
         settingsNextcloudKalender.text = getString(R.string.rw_kalender_verwalten_text)
@@ -407,7 +395,6 @@ class SettingsActivity : SimpleActivity() {
         }
         // zurueck von der Anmeldung (oder Abmeldung): gleich abgleichen
         org.fossify.calendar.helpers.RosenwegNextcloud.abgleichen(this@SettingsActivity, sofort = true) {
-            settingsNextcloud.text = ch.rosenweg4303.cloud.CloudStatus.kurz(this@SettingsActivity)
             settingsCaldavSync.isChecked = config.caldavSync
             settingsManageSyncedCalendarsHolder.beVisibleIf(config.caldavSync)
             settingsCaldavPullToRefreshHolder.beVisibleIf(config.caldavSync)
