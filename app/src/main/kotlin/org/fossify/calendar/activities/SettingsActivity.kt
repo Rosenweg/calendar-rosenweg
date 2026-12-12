@@ -271,8 +271,8 @@ class SettingsActivity : SimpleActivity() {
         config.defaultReminder3 = reminders.getOrElse(2) { REMINDER_OFF }
     }
 
-    override fun onActivityResult(requestCode: Int, resultCode: Int, resultData: Intent?) {
-        super.onActivityResult(requestCode, resultCode, resultData)
+    override fun onActivityResultReceived(requestCode: Int, resultCode: Int, resultData: Intent?) {
+        super.onActivityResultReceived(requestCode, resultCode, resultData)
         if (requestCode == GET_RINGTONE_URI && resultCode == RESULT_OK && resultData != null) {
             val newAlarmSound = storeNewYourAlarmSound(resultData)
             updateReminderSound(newAlarmSound)
@@ -1218,7 +1218,7 @@ class SettingsActivity : SimpleActivity() {
                     type = "text/plain"
 
                     try {
-                        startActivityForResult(this, PICK_SETTINGS_IMPORT_SOURCE_INTENT)
+                        launchForResult(this, PICK_SETTINGS_IMPORT_SOURCE_INTENT)
                     } catch (e: ActivityNotFoundException) {
                         toast(
                             org.fossify.commons.R.string.system_service_disabled,
@@ -1347,7 +1347,7 @@ class SettingsActivity : SimpleActivity() {
                         type = "text/calendar"
 
                         try {
-                            startActivityForResult(this, PICK_EVENTS_IMPORT_SOURCE_INTENT)
+                            launchForResult(this, PICK_EVENTS_IMPORT_SOURCE_INTENT)
                         } catch (e: ActivityNotFoundException) {
                             toast(
                                 org.fossify.commons.R.string.system_service_disabled,
@@ -1397,7 +1397,7 @@ class SettingsActivity : SimpleActivity() {
                     addCategory(Intent.CATEGORY_OPENABLE)
 
                     try {
-                        startActivityForResult(this, PICK_EVENTS_EXPORT_FILE_INTENT)
+                        launchForResult(this, PICK_EVENTS_EXPORT_FILE_INTENT)
                     } catch (e: ActivityNotFoundException) {
                         toast(
                             org.fossify.commons.R.string.system_service_disabled,

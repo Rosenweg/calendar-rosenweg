@@ -394,7 +394,7 @@ class EventActivity : SimpleActivity() {
         updateActionBarTitle()
     }
 
-    override fun onActivityResult(requestCode: Int, resultCode: Int, resultData: Intent?) {
+    override fun onActivityResultReceived(requestCode: Int, resultCode: Int, resultData: Intent?) {
         if (
             requestCode == SELECT_TIME_ZONE_INTENT
             && resultCode == RESULT_OK && resultData?.hasExtra(TIME_ZONE) == true
@@ -403,7 +403,7 @@ class EventActivity : SimpleActivity() {
             mEvent.timeZone = timeZone.zoneName
             updateTimeZoneText()
         }
-        super.onActivityResult(requestCode, resultCode, resultData)
+        super.onActivityResultReceived(requestCode, resultCode, resultData)
     }
 
     private fun gotEvent(
@@ -2036,7 +2036,7 @@ class EventActivity : SimpleActivity() {
         hideKeyboard()
         Intent(this, SelectTimeZoneActivity::class.java).apply {
             putExtra(CURRENT_TIME_ZONE, mEvent.getTimeZoneString())
-            startActivityForResult(this, SELECT_TIME_ZONE_INTENT)
+            launchForResult(this, SELECT_TIME_ZONE_INTENT)
         }
     }
 
