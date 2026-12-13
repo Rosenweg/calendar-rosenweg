@@ -159,7 +159,7 @@ dependencies {
     // Rosenweg Updater (ohne Geraet: alle Rosenweg-Apps aus dem Katalog der Anlage aktuell halten)
     "fossImplementation"("ch.rosenweg4303:updater:0.2.0") // nur foss, siehe oben
     // Rosenweg-Nextcloud: Zugang (KontoSpeicher, Anmeldeschirm) und CalDAV-Abgleich (dav/KalenderAbgleich)
-    implementation("ch.rosenweg4303:cloud:0.16.0")
+    implementation("ch.rosenweg4303:cloud:0.17.0")
     implementation(libs.fossify.commons)
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.swiperefreshlayout)
@@ -175,3 +175,8 @@ dependencies {
     ksp(libs.androidx.room.compiler)
     detektPlugins(libs.compose.detekt)
 }
+
+// detekt 1.23.x kennt als --jvm-target hoechstens 22 und laeuft nicht auf JDK 25 (CI: detekt-Job mit
+// JDK 21). Betrifft nur die Analyse, nicht den erzeugten Bytecode (Java 25).
+tasks.withType<io.gitlab.arturbosch.detekt.Detekt>().configureEach { jvmTarget = "22" }
+tasks.withType<io.gitlab.arturbosch.detekt.DetektCreateBaselineTask>().configureEach { jvmTarget = "22" }
