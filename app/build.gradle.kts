@@ -157,9 +157,9 @@ configurations.configureEach {
 
 dependencies {
     // Rosenweg Updater (ohne Geraet: alle Rosenweg-Apps aus dem Katalog der Anlage aktuell halten)
-    "fossImplementation"("ch.rosenweg4303:updater:0.2.0") // nur foss, siehe oben
+    "fossImplementation"("ch.rosenweg4303:updater:0.2.1") // nur foss, siehe oben
     // Rosenweg-Nextcloud: Zugang (KontoSpeicher, Anmeldeschirm) und CalDAV-Abgleich (dav/KalenderAbgleich)
-    implementation("ch.rosenweg4303:cloud:0.18.0")
+    implementation("ch.rosenweg4303:cloud:0.18.2")
     implementation(libs.fossify.commons)
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.swiperefreshlayout)
