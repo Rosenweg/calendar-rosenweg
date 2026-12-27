@@ -1,44 +1,44 @@
-Hast du genug von unübersichtlichen Kalendern und Datenschutzproblemen?
+Haben Sie genug von unübersichtlichen Kalendern und Datenschutzproblemen?
 
-Fossify Calendar ist hier, um das zu ändern. Dein Open-Source-Kraftpaket zur Verwaltung deines Lebens, dessen Kernstück der Datenschutz ist und das mit leistungsstarken Funktionen ausgestattet ist, um dich zu organisieren.
+Fossify Calendar ist hier, um das zu ändern. Ihr Open-Source-Kraftpaket zur Verwaltung Ihres Lebens, dessen Kernstück der Datenschutz ist und das mit leistungsstarken Funktionen ausgestattet ist, damit Sie den Überblick behalten.
 
 Hier ist, was Fossify Calendar anders macht:
 
 🚫 WERBEFREI UND PRIVAT: 
-Deine Termine bleiben deine. Keine Werbung, kein Tracking, keine aufdringlichen Berechtigungen.
+Ihre Termine gehören nur Ihnen. Keine Werbung, kein Tracking, keine aufdringlichen Berechtigungen.
 
 ⏰ FLEXIBEL UND ANPASSBAR: 
-Gestalte Termine präzise mit Zeiten, Dauer, Erinnerungen und erweiterten Wiederholungsregeln.
+Gestalten Sie Termine präzise mit Zeiten, Dauer, Erinnerungen und erweiterten Wiederholungsregeln.
 
 🔄 NAHTLOSE SYNCHRONISIERUNG: 
-Synchronisiere mühelos mit Google Kalender, Outlook, Nextcloud, Exchange und mehr.
+Synchronisieren Sie mühelos mit Google Kalender, Outlook, Nextcloud, Exchange und mehr.
 
-🎨 PERSONALISIERE DEINEN PLANER: 
-Stelle benutzerdefinierte Sounds, Audio-Loops, Vibrationen und Designs ein, die deinen Vorlieben entsprechen.
+🎨 PERSONALISIEREN SIE IHREN PLANER: 
+Stellen Sie benutzerdefinierte Sounds, Audio-Loops, Vibrationen und Designs ein, die Ihren Vorlieben entsprechen.
 
 🌈 LEBENDIGE WIDGETS: 
-Verschönere deinen Tag mit schönen Kalender-Widgets und -Designs für deinen Startbildschirm.
+Verschönern Sie Ihren Tag mit schönen Kalender-Widgets und -Designs für Ihren Startbildschirm.
 
 📅 MÜHELOSES TAGESMANAGEMENT:
-Plane deinen Tag mit Leichtigkeit, egal ob du ein vielbeschäftigter Berufstätiger oder ein Familienorganisator bist.
+Planen Sie Ihren Tag mit Leichtigkeit, egal ob Sie ein vielbeschäftigter Berufstätiger oder ein Familienorganisator sind.
 
 🎉 FEIERN IMPORTIEREN: 
-Verpasse nie wieder einen Geburtstag oder ein Jubiläum! Importiere ganz einfach Feiertage und besondere Daten.
+Verpassen Sie nie wieder einen Geburtstag oder ein Jubiläum! Importieren Sie ganz einfach Feiertage und besondere Daten.
 
 🔍 ANSICHTEN FILTERN: 
-Mit den Terminfiltern findest du schnell, wonach du suchst.
+Mit den Terminfiltern finden Sie schnell, wonach Sie suchen.
 
 📆 MEHRERE ANSICHTEN: 
-Wechsle mühelos zwischen Tages-, Wochen-, Monats-, Jahres- und Terminansichten.
+Wechseln Sie mühelos zwischen Tages-, Wochen-, Monats-, Jahres- und Terminansichten.
 
 ✨ ELEGANZ IM MATERIAL DESIGN: 
-Genieße eine intuitive und bedienfreundliche Oberfläche mit dynamischen Farbschemas.
+Genießen Sie eine intuitive und bedienfreundliche Oberfläche mit dynamischen Farbschemas.
 
-Außerdem ist Fossify Calendar Open Source! Werde Teil der lebendigen Community auf GitHub, trage zum Projekt bei und mach es zu deinem eigenen.
+Außerdem ist Fossify Calendar Open Source! Werden Sie Teil der lebendigen Community auf GitHub, tragen Sie zum Projekt bei und machen Sie es zu Ihrem eigenen.
 
-Lade Fossify Calendar jetzt herunter und erlebe die Macht eines privaten und anpassbaren Kalenders.
+Laden Sie Fossify Calendar jetzt herunter und erleben Sie die Macht eines privaten und anpassbaren Kalenders.
 
-Entdecke weitere Apps von Fossify: https://www.fossify.org
+Entdecken Sie weitere Apps von Fossify: https://www.fossify.org
 Open-Source-Code: https://www.github.com/FossifyOrg
-Tritt der Community auf Reddit bei: https://www.reddit.com/r/Fossify
-Verbinde dich auf Telegram: https://t.me/Fossify
+Treten Sie der Community auf Reddit bei: https://www.reddit.com/r/Fossify
+Verbinden Sie sich auf Telegram: https://t.me/Fossify

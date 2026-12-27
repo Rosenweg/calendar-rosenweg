@@ -52,7 +52,7 @@ object NextcloudKalenderDialog {
                     im(a, "Umbenannt", fertig) { it.kalenderAendern(k.id, neu, k.farbe) }
                 } else AlertDialog.Builder(a).setTitle("„${k.name}“ löschen?")
                     .setMessage(
-                        if (k.nurLesen) "Die Freigabe für dich wird beendet."
+                        if (k.nurLesen) "Die Freigabe für Sie wird beendet."
                         else "Der Kalender wird in der Nextcloud mit allen Terminen gelöscht " +
                             "(Papierkorb der Nextcloud)."
                     )

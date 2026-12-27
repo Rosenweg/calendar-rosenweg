@@ -42,8 +42,8 @@ object RosenwegNextcloud {
     private const val TAG = "RosenwegNextcloud"
     private const val ABSTAND_MS = 2 * 60 * 1000L
     const val APP = "Rosenweg Kalender (Android)"
-    const val BESCHREIBUNG = "Deine Kalender aus der Rosenweg-Nextcloud erscheinen hier – alle, auch " +
-        "freigegebene. Was du hier einträgst oder änderst, geht sofort zurück in die Nextcloud; " +
+    const val BESCHREIBUNG = "Ihre Kalender aus der Rosenweg-Nextcloud erscheinen hier – alle, auch " +
+        "freigegebene. Was Sie hier eintragen oder ändern, geht sofort zurück in die Nextcloud; " +
         "Einladungen verschickt die Nextcloud."
     private const val PREFS = "rosenweg_nextcloud_kalender"
     private const val IDS = "ids"
