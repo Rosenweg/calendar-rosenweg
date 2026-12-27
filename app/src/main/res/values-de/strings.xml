@@ -24,9 +24,9 @@
     <string name="event_added">Termin erfolgreich hinzugefügt</string>
     <string name="event_updated">Termin erfolgreich aktualisiert</string>
     <string name="filter_events_by_type">Termine nach Kalender filtern</string>
-    <string name="please_fill_location">Bitte trage einen Ort ein, der auf einer Karte angezeigt werden soll</string>
+    <string name="please_fill_location">Bitte tragen Sie einen Ort ein, der auf einer Karte angezeigt werden soll</string>
     <string name="public_event_notification_text">Ein Termin steht an</string>
-    <string name="everything_filtered_out">Du hast alle Kalender herausgefiltert</string>
+    <string name="everything_filtered_out">Sie haben alle Kalender herausgefiltert</string>
     <string name="event_color">Terminfarbe</string>
     <string name="default_calendar_color">Standardkalenderfarbe</string>
     <string name="task">Aufgabe</string>
@@ -137,7 +137,7 @@
     <string name="select_event_type">Einen Kalender auswählen</string>
     <string name="move_events_into_default">Betroffene Termine in den Standardkalender verschieben</string>
     <string name="remove_affected_events">Betroffene Termine dauerhaft löschen</string>
-    <string name="unsync_caldav_calendar">Um einen CalDAV-Kalender zu entfernen, musst du ihn desynchronisieren</string>
+    <string name="unsync_caldav_calendar">Um einen CalDAV-Kalender zu entfernen, müssen Sie ihn desynchronisieren</string>
     <string name="holidays">Feiertage</string>
     <string name="national_holidays">Nationale Feiertage</string>
     <string name="religious_holidays">Religiöse Feiertage</string>
@@ -198,9 +198,9 @@
     <string name="editing_calendar_failed">Ändern des Kalenders fehlgeschlagen</string>
     <string name="syncing">Wird synchronisiert …</string>
     <string name="synchronization_completed">Synchronisierung erfolgreich</string>
-    <string name="select_a_different_caldav_color">Wähle eine andere Farbe (wird möglicherweise nur lokal angewendet)</string>
-    <string name="insufficient_permissions">Dir fehlt die Berechtigung zum Ändern des ausgewählten Kalenders</string>
-    <string name="caldav_event_not_found">Der Termin wurde nicht gefunden. Bitte aktiviere die Synchronisierung für den Kalender in den Einstellungen.</string>
+    <string name="select_a_different_caldav_color">Wählen Sie eine andere Farbe (wird möglicherweise nur lokal angewendet)</string>
+    <string name="insufficient_permissions">Ihnen fehlt die Berechtigung zum Ändern des ausgewählten Kalenders</string>
+    <string name="caldav_event_not_found">Der Termin wurde nicht gefunden. Bitte aktivieren Sie die Synchronisierung für den Kalender in den Einstellungen.</string>
     <string name="no_synchronized_calendars">Es wurden keine synchronisierbaren Kalender gefunden</string>
     <string name="status_free">Verfügbar</string>
     <string name="status_busy">Beschäftigt</string>
@@ -241,23 +241,23 @@
         <item quantity="one">Innerhalb des nächsten Monats</item>
         <item quantity="other">Innerhalb der nächsten %d Monate</item>
     </plurals>
-    <string name="accessibility_previous_month">Gehe zum vorherigen Monat</string>
-    <string name="accessibility_next_month">Gehe zum nächsten Monat</string>
-    <string name="accessibility_previous_day">Gehe zum vorherigen Tag</string>
-    <string name="accessibility_next_day">Gehe zum nächsten Tag</string>
+    <string name="accessibility_previous_month">Zum vorherigen Monat wechseln</string>
+    <string name="accessibility_next_month">Zum nächsten Monat wechseln</string>
+    <string name="accessibility_previous_day">Zum vorherigen Tag wechseln</string>
+    <string name="accessibility_next_day">Zum nächsten Tag wechseln</string>
     <string name="faq_1_title">Wie kann ich Feiertage löschen, die über „Feiertage hinzufügen“ importiert wurden\?</string>
-    <string name="faq_1_text">Auf diese Weise erstellte Feiertage werden als Kalender „Feiertage“ eingefügt. Du kannst unter „Einstellungen -&gt; Kalender verwalten“ auf den entsprechenden Kalender lange drücken und ihn mit dem Papierkorbsymbol löschen.</string>
+    <string name="faq_1_text">Auf diese Weise erstellte Feiertage werden als Kalender „Feiertage“ eingefügt. Sie können unter „Einstellungen -&gt; Kalender verwalten“ auf den entsprechenden Kalender lange drücken und ihn mit dem Papierkorbsymbol löschen.</string>
     <string name="faq_2_title">Kann ich meine Termine über Google Kalender oder andere CalDAV-unterstützende Dienste synchronisieren\?</string>
     <string name="faq_2_title_extra">Kann ich auch Kalender mit anderen teilen\?</string>
-    <string name="faq_2_text">Ja, aktiviere einfach „CalDAV-Synchronisierung“ in den Einstellungen und wähle die Kalender aus, die du synchronisieren möchtest. Du benötigst jedoch eine Drittanbieter-App, welche die Synchronisierung zwischen dem Gerät und Servern handhabt. Falls du einen Google-Kalender synchronisieren möchtest, kannst du dafür die offizielle Kalender-App verwenden. Für andere Kalender benötigst du einen Synchronisierungsadapter wie z. B. DAVx5.</string>
+    <string name="faq_2_text">Ja, aktivieren Sie einfach „CalDAV-Synchronisierung“ in den Einstellungen und wählen Sie die Kalender aus, die Sie synchronisieren möchten. Sie benötigen jedoch eine Drittanbieter-App, welche die Synchronisierung zwischen dem Gerät und Servern handhabt. Falls Sie einen Google-Kalender synchronisieren möchten, können Sie dafür die offizielle Kalender-App verwenden. Für andere Kalender benötigen Sie einen Synchronisierungsadapter wie z. B. DAVx5.</string>
     <string name="faq_3_title">Ich sehe die Erinnerungen, aber ich höre keinen Ton. Was kann ich tun\?</string>
-    <string name="faq_3_text">Nicht nur die Anzeige der eigentlichen Erinnerung, sondern auch die Wiedergabe des Tons ist stark vom jeweiligen System abhängig. Wenn du keinen Ton hörst, versuche in den Einstellungen die Option „Audioausgabekanal für Erinnerungen“ auszuwählen und einen anderen Wert einzustellen. Wenn das immer noch nichts ändert, überprüfe deine Lautstärkeeinstellungen und ob der gewählte Kanal nicht stummgeschaltet ist.</string>
+    <string name="faq_3_text">Nicht nur die Anzeige der eigentlichen Erinnerung, sondern auch die Wiedergabe des Tons ist stark vom jeweiligen System abhängig. Wenn Sie keinen Ton hören, versuchen Sie in den Einstellungen die Option „Audioausgabekanal für Erinnerungen“ auszuwählen und einen anderen Wert einzustellen. Wenn das immer noch nichts ändert, überprüfen Sie Ihre Lautstärkeeinstellungen und ob der gewählte Kanal nicht stummgeschaltet ist.</string>
     <string name="faq_4_title">Unterstützt die App Zeitzonen?</string>
     <string name="faq_4_text">Ja. Standardmäßig werden alle neuen Termine in der aktuellen Zeitzone des Gerätes erstellt. Um die Zeitzone eines Termins ändern zu können, muss die Option „Ändern der Zeitzonen für Termine zulassen“ in den Einstellungen aktiviert sein. Die Zeitzone eines Termins kann dann beim Anlegen oder Bearbeiten geändert werden. Standardmäßig ist diese Funktion deaktiviert, da die meisten Nutzer sie nicht benötigen werden.</string>
     <string name="faq_5_title">Die App zeigt keine Benachrichtigungen an, woran liegt das?</string>
-    <string name="faq_5_text">Überprüfe den Akku deines Geräts und die Benachrichtigungseinstellungen, um sicherzustellen, dass die Erinnerungen nicht blockiert werden oder die App im Hintergrund beendet wird. Vielleicht möchtest du auch einen Blick auf &lt;a href=https://dontkillmyapp.com&gt;https://dontkillmyapp.com&lt;/a&gt; werfen, dort lassen sich einige nützliche Tipps finden.</string>
+    <string name="faq_5_text">Überprüfen Sie den Akku Ihres Geräts und die Benachrichtigungseinstellungen, um sicherzustellen, dass die Erinnerungen nicht blockiert werden oder die App im Hintergrund beendet wird. Vielleicht möchten Sie auch einen Blick auf &lt;a href=https://dontkillmyapp.com&gt;https://dontkillmyapp.com&lt;/a&gt; werfen, dort lassen sich einige nützliche Tipps finden.</string>
     <string name="faq_6_title">Wie kann ich einen bestehenden Kalender ändern oder löschen?</string>
-    <string name="faq_6_text">Du kannst beides in der App unter „Einstellungen – Kalender verwalten“ einstellen. Klicke einfach auf den gewünschten Termin, um die Beschriftung und Farbe zu ändern, oder wähle den gewünschten Termin durch langes Drücken aus und verwende das Papierkorbsymbol im oberen Menü zum Löschen.</string>
+    <string name="faq_6_text">Sie können beides in der App unter „Einstellungen – Kalender verwalten“ einstellen. Klicken Sie einfach auf den gewünschten Termin, um die Beschriftung und Farbe zu ändern, oder wählen Sie den gewünschten Termin durch langes Drücken aus und verwenden Sie das Papierkorbsymbol im oberen Menü zum Löschen.</string>
     <string name="caldav">CalDAV</string>
     <string name="public_holidays">Gesetzliche Feiertage</string>
     <string name="other_holidays">Andere Feier- und Gedenktage</string>
@@ -268,5 +268,5 @@
     <string name="offline_never_synced">Offline (nie synchronisiert)</string>
     <string name="manage_holidays">Feiertage verwalten</string>
     <string name="holidays_updated">Feiertage aktualisiert</string>
-    <string name="holiday_management_notice">Die App aktualisiert Feiertage nun automatisch. Wähle deine Länder erneut aus, um diese Funktion zu aktivieren. Zuvor importierte Feiertage müssen möglicherweise manuell entfernt werden.</string>
+    <string name="holiday_management_notice">Die App aktualisiert Feiertage nun automatisch. Wählen Sie Ihre Länder erneut aus, um diese Funktion zu aktivieren. Zuvor importierte Feiertage müssen möglicherweise manuell entfernt werden.</string>
 </resources>
